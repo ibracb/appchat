@@ -39,13 +39,13 @@ appchat/
 
 ## Requirements
 
-- **Java 21+** — check with `java --version`
-- **Maven 3+** — check with `mvn --version`
+- **Java 21+:** check with `java --version`
+- **Maven 3+:** check with `mvn --version`
 
 ## Installation
 
+Clone the repository:
 ```bash
-# Clone the repository
 git clone https://github.com/ibracb/appchat.git
 cd appchat
 ```
@@ -76,8 +76,8 @@ The server keeps running in the foreground. Leave it open while you use the appl
 
 The application needs **two terminals open at the same time**:
 
-1. **Terminal 1** — the persistence server (previous section), which must be left running.
-2. **Terminal 2** — the application:
+1. **Terminal 1:** the persistence server (previous section), which must be left running.
+2. **Terminal 2:** the application. Run it with:
 
 ```bash
 mvn compile exec:java -Dexec.mainClass="umu.tds.apps.app.AppChat"
@@ -102,18 +102,18 @@ On startup, the application loads a set of example users. Each user has his own 
 
 This README covers installation and running. For the complete technical documentation, see [`docs/`](docs/):
 
-- [User stories](docs/01-user-stories.md) — user stories and acceptance criteria.
-- [Class diagram](docs/02-class-diagram.md) — the class diagram of the model.
-- [Sequence diagram](docs/03-sequence-diagram.md) — the sequence diagram (flow of adding a contact to a group).
-- [Architecture](docs/04-architecture.md) — the layered architecture and the package structure.
-- [Design patterns](docs/05-design-patterns.md) — the design patterns used.
+- [User stories](docs/01-user-stories.md): user stories and acceptance criteria.
+- [Class diagram](docs/02-class-diagram.md): the class diagram of the model.
+- [Sequence diagram](docs/03-sequence-diagram.md): the sequence diagram (flow of adding a contact to a group).
+- [Architecture](docs/04-architecture.md): the layered architecture and the package structure.
+- [Design patterns](docs/05-design-patterns.md): the design patterns used.
 
 ## Academic context
 
 - **Subject:** Software Development Technologies
 - **Degree:** BSc in Computer Engineering
 - **University:** University of Murcia
-- **Year:** 2024–2025
+- **Year:** 2024-2025
 
 ## Authors
 
