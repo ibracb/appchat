@@ -1,13 +1,13 @@
 # User stories
 
-## 2. Register
+## 1. Register
 As a user, I want to register so that I can send and/or receive messages.
 
 - When "register" is pressed on the login window, the system shows the fields required to complete the registration.
 - If required fields are missing (all except greeting and image), the system shows an error and allows another attempt.
 - If the passwords entered do not match, the system shows an error and allows another attempt.
 
-## 1. Login
+## 2. Login
 As a user, I want to log in so that I can send and receive messages.
 
 - If the user is registered and enters their credentials correctly, the system shows the main window.
