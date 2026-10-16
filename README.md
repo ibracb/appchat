@@ -15,13 +15,6 @@
 
 AppChat is a desktop chat application inspired by popular apps like WhatsApp. Its purpose is to make it easy to stay in touch with the people around you: it brings your contacts and groups together in one place and lets you exchange messages simply and naturally. An optional Premium subscription adds a few extras for regular users.
 
-## Demo
-
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/812f0e06-9e84-40ac-8831-4c17fb2d3a58"
-    controls width="800"></video>
-</p>
-
 ## Project structure
 
 ```
